@@ -9,3 +9,7 @@
 ![](https://i.imgur.com/dmr1LsG.png)
 
 ![](https://i.imgur.com/9pmbFF9.png)
+
+**Platforms**
+
+![](https://i.imgur.com/UxT3bQF.png)
