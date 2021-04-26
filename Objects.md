@@ -1,6 +1,6 @@
 **Button**
 ![](https://i.imgur.com/Xj57TjC.jpg)
-I decided to model the button off AVGN 2 Assimilation because it makes sense for it to be a button on the ground instead of a button of a wall. I made the colour of the button grey in order to 
+I decided to model the button off AVGN 2 Assimilation because it makes sense for it to be a button on the ground instead of a button of a wall. I had writing on it when the button is deactivated so that the player knows that it is important. I made the colour grey so that it stands out but also it keeps to the grayscale aesthetic.
 ![](https://i.imgur.com/i1bGRpp.png)
 
 ![](https://i.imgur.com/7uAgfP1.png)
