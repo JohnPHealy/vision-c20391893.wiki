@@ -1,6 +1,6 @@
 **Button**
 ![](https://i.imgur.com/Xj57TjC.jpg)
-I decided to model the button off AVGN 2 Assimilation because it makes sense for it to be a button on the ground instead of a button of a wall.
+I decided to model the button off stock pictures I found online as well as the game AVGN 2 Assimilation. I chose these button examples as inspiration for my button because it makes sense for it to be  on the ground instead of a button of a wall.
 
 
 
