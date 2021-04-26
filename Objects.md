@@ -15,6 +15,8 @@ When the button is activated, I gave it a deflated look to show that it has deac
 ![](https://i.imgur.com/ooLk6jU.png)
 
 For the whiteboxing, I had it as a red box in order for it to stand out
+
+
 **Player**
 
 ![](https://i.imgur.com/dmr1LsG.png)
