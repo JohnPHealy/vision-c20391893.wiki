@@ -19,6 +19,7 @@ I had writing on it when the button is deactivated so that the player knows that
 When the button is activated, I gave it a deflated look to show that it has activated and I made the button yellow to keep with the colour aesthetic.
 
 
+
 **Player**
 
 ![](https://i.imgur.com/dmr1LsG.png)
@@ -29,6 +30,7 @@ For the whiteboxing, I had the player a ball in order to  I decided to keep the 
 ![](https://i.imgur.com/9pmbFF9.png)
 
 I did decide to change the colour of the ball to navy when the button is pressed to add to the colour aesthetic and to show that the player just pressed a button that affects the whole level and not just the platforms.
+
 
 
 **Platforms**
