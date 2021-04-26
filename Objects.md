@@ -26,8 +26,14 @@ When the button is activated, I gave it a deflated look to show that it has acti
 
 ![](https://i.imgur.com/dmr1LsG.png)
 
+For the whiteboxing, I had the player a ball in order to  I decided to keep the ball a ball because I felt like it worked best for the art style of the game.
+
 ![](https://i.imgur.com/9pmbFF9.png)
+
+I did decide to change the colour of the ball to navy when the button is pressed to add to the colour aesthetic and to show that the player just pressed a button that affects the whole level and not just the platforms.
 
 **Platforms**
 
 ![](https://i.imgur.com/UxT3bQF.png)
+
+For the platforms I kept them just red platforms in order to keep with the art style.
