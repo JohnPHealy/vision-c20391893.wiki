@@ -5,6 +5,7 @@ I decided to model the button off AVGN 2 Assimilation because it makes sense for
 
 
 ![](https://i.imgur.com/7uAgfP1.png)
+
 I had writing on it when the button is deactivated so that the player knows that it is important. I made the colour grey so that it stands out but also it keeps to the grayscale aesthetic.
 
 ![](https://i.imgur.com/i1bGRpp.png)
