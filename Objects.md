@@ -10,6 +10,8 @@ I had writing on it when the button is deactivated so that the player knows that
 
 ![](https://i.imgur.com/i1bGRpp.png)
 
+When the button is activated, I gave it a deflated look to show that it has deactivated
+
 **Player**
 
 ![](https://i.imgur.com/dmr1LsG.png)
